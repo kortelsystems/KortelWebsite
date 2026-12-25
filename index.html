@@ -1,22 +1,611 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Kortel Systems builds modern software, cloud solutions, and digital experiences." />
-  <title>Kortel Systems | Software Solutions</title>
-  <style>
-    :root{--bg:#081225;--panel:#111e35;--text:#f6f9ff;--muted:#aebbd0;--accent:#54d8c7;--blue:#698cff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 24px}header{border-bottom:1px solid #ffffff18;background:#081225e8;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}.logo{font-size:1.3rem;font-weight:800;letter-spacing:-.6px}.logo span{color:var(--accent)}.links{display:flex;align-items:center;gap:26px}.links a:hover{color:var(--accent)}.btn{display:inline-block;padding:12px 21px;border-radius:10px;background:var(--accent);color:#062329;font-weight:750;border:0;cursor:pointer}.btn:hover{background:#8bf0e3}.btn.secondary{background:#ffffff12;color:white;border:1px solid #ffffff35}.hero{padding:110px 0 100px;background:radial-gradient(circle at 78% 30%,#28458b70,transparent 38%),radial-gradient(circle at 15% 75%,#12685c40,transparent 35%)}.hero-grid{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:45px}.eyebrow{color:var(--accent);font-weight:750;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}h1{font-size:clamp(2.7rem,5.4vw,4.9rem);line-height:1.1;letter-spacing:-2px;margin:16px 0 22px}h1 em{font-style:normal;color:var(--accent)}.lead{color:var(--muted);font-size:1.13rem;max-width:580px}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.visual{min-height:350px;background:linear-gradient(140deg,#1c3561,#0d2034);border:1px solid #ffffff20;border-radius:24px;padding:25px;box-shadow:0 30px 80px #0005;transform:rotate(2deg)}.window{height:100%;border-radius:14px;background:#081529;overflow:hidden;border:1px solid #ffffff20}.dots{display:flex;gap:7px;padding:15px;border-bottom:1px solid #ffffff15}.dots i{height:9px;width:9px;border-radius:50%;background:#ff7585}.dots i:nth-child(2){background:#ffcc70}.dots i:nth-child(3){background:#54d8c7}.code{padding:26px;font:15px/2 ui-monospace,SFMono-Regular,Consolas,monospace;color:#a7bfff}.code .green{color:#54d8c7}.code .purple{color:#c7a7ff}.code .indent{padding-left:24px}section{padding:88px 0}.section-head{max-width:680px;margin-bottom:38px}h2{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.2;letter-spacing:-1px;margin:10px 0}.section-head p,.card p,.about p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--panel);border:1px solid #ffffff15;border-radius:18px;padding:30px;transition:transform .2s}.card:hover{transform:translateY(-5px)}.icon{font-size:2rem;display:block;margin-bottom:15px}.card h3{margin:0 0 8px;font-size:1.25rem}.about{background:#0d1a30}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature{padding:15px 0;border-bottom:1px solid #ffffff20;color:#dce6f8}.feature strong{color:var(--accent);margin-right:12px}.contact-box{text-align:center;background:linear-gradient(125deg,#193966,#11534f);border-radius:25px;padding:65px 25px}.contact-box p{color:#d5e5ec}.contact-box h2{margin:12px 0}footer{padding:30px 0;border-top:1px solid #ffffff1c;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.menu{display:none;background:none;border:1px solid #ffffff40;color:white;border-radius:8px;padding:8px 12px;font-size:1.1rem}@media(max-width:760px){.menu{display:block}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0d1a30;padding:22px 24px;flex-direction:column;align-items:stretch}.links.open{display:flex}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.visual{min-height:290px;transform:none}.grid{grid-template-columns:1fr}section{padding:65px 0}}
-  </style>
-</head>
-<body>
-<header><div class="wrap"><nav aria-label="Main navigation"><a href="#home" class="logo">Kortel<span> Systems.</span></a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="links" id="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact" class="btn">Contact Us</a></div></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Your technology partner</div><h1>Building software for a <em>smarter future.</em></h1><p class="lead">Kortel Systems helps ambitious businesses turn ideas into powerful digital products with thoughtful design, reliable engineering, and scalable technology.</p><div class="actions"><a href="#services" class="btn">Explore Services →</a><a href="#contact" class="btn secondary">Let's Talk</a></div></div><div class="visual" aria-label="Decorative software code illustration"><div class="window"><div class="dots"><i></i><i></i><i></i></div><div class="code"><div><span class="purple">const</span> future = {</div><div class="indent">innovation: <span class="green">true</span>,</div><div class="indent">quality: <span class="green">"exceptional"</span>,</div><div class="indent">solutions: [</div><div class="indent" style="padding-left:48px">"web", "cloud", "apps"</div><div class="indent">]</div><div>};</div><br><div><span class="green">// Let's build something great.</span></div></div></div></div></div></section>
-<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Solutions that move your business forward</h2><p>From concept to launch, we create technology that solves real challenges.</p></div><div class="grid"><article class="card"><span class="icon">💻</span><h3>Web Development</h3><p>Fast, responsive websites and web applications built around your business goals.</p></article><article class="card"><span class="icon">📱</span><h3>Mobile Applications</h3><p>Intuitive mobile experiences designed to keep your customers connected.</p></article><article class="card"><span class="icon">☁️</span><h3>Cloud Solutions</h3><p>Flexible infrastructure and cloud-first systems built for growth.</p></article><article class="card"><span class="icon">⚙️</span><h3>Custom Software</h3><p>Tailored tools that simplify operations and streamline everyday work.</p></article><article class="card"><span class="icon">🎨</span><h3>UI/UX Design</h3><p>Clear, elegant interfaces that make complex products feel simple.</p></article><article class="card"><span class="icon">🛡️</span><h3>Support & Maintenance</h3><p>Ongoing improvements to keep your software secure and dependable.</p></article></div></div></section>
-<section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow">About Kortel Systems</div><h2>Technology with purpose. Built around you.</h2><p>We believe great software starts with understanding people and their challenges. Our approach combines practical thinking, modern technology, and attention to detail.</p><p>Whether you're launching something new or modernizing an existing platform, we're here to help bring your vision to life.</p></div><div><div class="feature"><strong>01</strong> Collaborative, client-first approach</div><div class="feature"><strong>02</strong> Modern, scalable solutions</div><div class="feature"><strong>03</strong> Focus on performance and usability</div><div class="feature"><strong>04</strong> Long-term technology thinking</div></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact-box"><div class="eyebrow">Let's connect</div><h2>Have a project in mind?</h2><p>Tell us what you're building. We'd love to hear your idea.</p><a class="btn" href="mailto:hello@kortelsystems.com?subject=Project%20Inquiry">Email Kortel Systems →</a><p style="font-size:.82rem;margin-bottom:0">Replace the example email address with your actual business email before publishing.</p></div></div></section>
-</main><footer><div class="wrap foot"><span>© <span id="year"></span> Kortel Systems. All rights reserved.</span><span>Built for what's next.</span></div></footer>
-<script>const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta
+            name="description"
+            content="Kortel Systems software development and support for textile and engineering industries using cloud-native technology."
+        />
+        <title>Kortel Systems | Software Development & Support</title>
+        <style>
+            :root {
+                --bg: #081426;
+                --panel: #14253c;
+                --text: #f6faff;
+                --muted: #bac9d9;
+                --mint: #61e3cc;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--text);
+                font:
+                    16px/1.65 system-ui,
+                    Segoe UI,
+                    Arial,
+                    sans-serif;
+            }
+            a {
+                color: inherit;
+                text-decoration: none;
+            }
+            .container {
+                width: min(1120px, calc(100% - 40px));
+                margin: auto;
+            }
+            header {
+                position: sticky;
+                top: 0;
+                background: #081426f2;
+                border-bottom: 1px solid #ffffff1c;
+                z-index: 5;
+            }
+            nav {
+                min-height: 74px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 20px;
+            }
+            .brand {
+                font-size: 1.4rem;
+                font-weight: 800;
+            }
+            .brand span,
+            .accent,
+            .eyebrow {
+                color: var(--mint);
+            }
+            .navlinks {
+                display: flex;
+                align-items: center;
+                gap: 24px;
+            }
+            .navlinks a:hover,
+            .contact-links a:hover {
+                color: var(--mint);
+            }
+            .button {
+                display: inline-block;
+                background: var(--mint);
+                color: #062329;
+                padding: 12px 23px;
+                border-radius: 10px;
+                font-weight: 750;
+            }
+            .button:hover {
+                background: #a1f5e8;
+            }
+            .button.outline {
+                background: transparent;
+                color: white;
+                border: 1px solid #ffffff55;
+            }
+            .menu {
+                display: none;
+                border: 1px solid #ffffff55;
+                border-radius: 8px;
+                background: transparent;
+                color: white;
+                padding: 6px 12px;
+                font-size: 1.3rem;
+            }
+            .hero {
+                background: radial-gradient(circle at 85% 25%, #31588b70, transparent 40%),
+                    radial-gradient(circle at 10% 90%, #155e5b60, transparent 38%);
+                padding: 110px 0;
+            }
+            .hero-layout {
+                display: grid;
+                grid-template-columns: 1.2fr 1fr;
+                align-items: center;
+                gap: 50px;
+            }
+            .eyebrow {
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                font-weight: 750;
+                font-size: 0.8rem;
+            }
+            h1 {
+                font-size: clamp(2.6rem, 5vw, 4.6rem);
+                line-height: 1.1;
+                letter-spacing: -2px;
+                margin: 16px 0 24px;
+            }
+            h2 {
+                font-size: clamp(2rem, 3.5vw, 2.8rem);
+                line-height: 1.2;
+                margin: 12px 0 18px;
+            }
+            h3 {
+                margin: 8px 0;
+                font-size: 1.24rem;
+            }
+            p {
+                color: var(--muted);
+            }
+            .lead {
+                font-size: 1.14rem;
+            }
+            .actions {
+                display: flex;
+                gap: 14px;
+                flex-wrap: wrap;
+                margin-top: 30px;
+            }
+            .codebox {
+                border-radius: 22px;
+                background: linear-gradient(140deg, #203b63, #112b3a);
+                padding: 25px;
+                border: 1px solid #ffffff25;
+                box-shadow: 0 30px 80px #0005;
+            }
+            .terminal {
+                border: 1px solid #ffffff25;
+                background: #081629;
+                border-radius: 14px;
+                overflow: hidden;
+            }
+            .dots {
+                padding: 14px;
+                border-bottom: 1px solid #ffffff25;
+                color: #fa8e91;
+                letter-spacing: 7px;
+            }
+            .terminal pre {
+                padding: 20px;
+                color: #a7f2df;
+                overflow: auto;
+                line-height: 2;
+                font-size: clamp(0.75rem, 1.3vw, 0.95rem);
+            }
+            section {
+                padding: 85px 0;
+            }
+            .intro {
+                max-width: 720px;
+                margin-bottom: 35px;
+            }
+            .cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+            .card {
+                padding: 28px;
+                border-radius: 18px;
+                background: var(--panel);
+                border: 1px solid #ffffff16;
+            }
+            .card .icon {
+                font-size: 2rem;
+            }
+            .alternate {
+                background: #0e1d32;
+            }
+            .about-layout {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 60px;
+                align-items: center;
+            }
+            .points {
+                list-style: none;
+                padding: 0;
+            }
+            .points li {
+                padding: 14px 0;
+                border-bottom: 1px solid #ffffff20;
+            }
+            .points b {
+                color: var(--mint);
+                margin-right: 15px;
+            }
+            .contact-panel {
+                text-align: center;
+                background: linear-gradient(130deg, #1a4169, #11544f);
+                border-radius: 25px;
+                padding: 60px 25px;
+            }
+            .contact-links {
+                display: flex;
+                justify-content: center;
+                gap: 12px 30px;
+                flex-wrap: wrap;
+                margin: 24px 0;
+                font-weight: 650;
+            }
+            .contact-links a {
+                overflow-wrap: anywhere;
+            }
+            footer {
+                padding: 28px 0;
+                border-top: 1px solid #ffffff20;
+                color: var(--muted);
+            }
+            @media (max-width: 760px) {
+                .menu {
+                    display: block;
+                }
+                .navlinks {
+                    display: none;
+                    position: absolute;
+                    top: 74px;
+                    left: 0;
+                    right: 0;
+                    background: #0e1d32;
+                    padding: 20px;
+                    flex-direction: column;
+                    align-items: stretch;
+                }
+                .navlinks.open {
+                    display: flex;
+                }
+                .hero {
+                    padding: 65px 0;
+                }
+                .hero-layout,
+                .about-layout {
+                    grid-template-columns: 1fr;
+                }
+                .cards {
+                    grid-template-columns: 1fr;
+                }
+                section {
+                    padding: 65px 0;
+                }
+                .contact-links {
+                    flex-direction: column;
+                }
+            }
+            .case-note {
+                border-left: 3px solid var(--mint);
+                padding: 9px 14px;
+                background: #ffffff0b;
+                border-radius: 0 8px 8px 0;
+                font-size: 0.91rem;
+            }
+            .case-label {
+                color: var(--mint);
+                font-size: 0.72rem;
+                font-weight: 800;
+                letter-spacing: 1.1px;
+            }
+            .case-visual {
+                min-height: 120px;
+                background: linear-gradient(135deg, #24456b, #11625c);
+                border-radius: 12px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 6px;
+                font-size: 2rem;
+                margin: 16px 0 20px;
+            }
+            .case-visual span {
+                font-size: 0.82rem;
+                font-weight: 750;
+                color: #e7fffb;
+            }
+            .case-cards .card p {
+                font-size: 0.94rem;
+            }
+            .case-cards strong {
+                color: #f6faff;
+            }
+            .case-action {
+                margin-top: 30px;
+                text-align: center;
+            }
+            .case-extra {
+                margin-top: 20px;
+            }
+            .case-extra .card {
+                max-width: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <nav aria-label="Main navigation">
+                    <a class="brand" href="#home">Kortel <span>Systems.</span></a
+                    ><button type="button" class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">
+                        ☰
+                    </button>
+                    <div class="navlinks" id="navlinks">
+                        <a href="#home">Home</a><a href="#services">Services</a><a href="#industries">Industries</a
+                        ><a href="#projects">Projects</a><a href="#about">About</a
+                        ><a href="#contact" class="button">Contact Us</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="hero" id="home">
+                <div class="container hero-layout">
+                    <div>
+                        <div class="eyebrow">Your technology partner</div>
+                        <h1>Building software for a <span class="accent">smarter future.</span></h1>
+                        <p class="lead">
+                            Kortel Systems delivers software development and support for businesses, with a focus on
+                            textile and engineering industries and modern cloud-native technology.
+                        </p>
+                        <div class="actions">
+                            <a class="button" href="#services">Explore Services →</a
+                            ><a class="button outline" href="#contact">Let's Talk</a>
+                        </div>
+                    </div>
+                    <div class="codebox" aria-label="Decorative software code example">
+                        <div class="terminal">
+                            <div class="dots">● ● ●</div>
+                            <pre>
+const kortelSystems = {
+  industries: [
+    "Textile", "Engineering"
+  ],
+  services: [
+    "Development", "Support"
+  ],
+  approach: "Cloud Native"
+};
+// Let's build what comes next.</pre
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="services">
+                <div class="container">
+                    <div class="intro">
+                        <div class="eyebrow">What we do</div>
+                        <h2>Software solutions that help businesses grow</h2>
+                        <p>
+                            From planning and development to production support, release management, and IT auditing and
+                            compliance management, we help teams run dependable software.
+                        </p>
+                    </div>
+                    <div class="cards">
+                        <article class="card">
+                            <div class="icon">💻</div>
+                            <h3>Web Development</h3>
+                            <p>Responsive websites and business web applications.</p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">📱</div>
+                            <h3>Mobile Applications</h3>
+                            <p>Intuitive applications for connected teams and customers.</p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">☁️</div>
+                            <h3>Cloud Solutions</h3>
+                            <p>Cloud-native applications and scalable architectures.</p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">⚙️</div>
+                            <h3>Custom Software</h3>
+                            <p>Solutions tailored to business workflows and requirements.</p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Clear, usable digital interfaces.</p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">🛠️</div>
+                            <h3>Support & Maintenance</h3>
+                            <p>Continuous technical support and software improvements.</p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">🔍</div>
+                            <h3>IT Auditing &amp; Compliance Management</h3>
+                            <p>
+                                IT control reviews, audit readiness, compliance tracking, documentation, and remediation
+                                coordination.
+                            </p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">🧰</div>
+                            <h3>Production Support</h3>
+                            <p>
+                                Application monitoring, incident triage, issue resolution, root-cause analysis, and
+                                operational continuity.
+                            </p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">🚀</div>
+                            <h3>Release Management</h3>
+                            <p>
+                                Release planning, deployment coordination, change tracking, validation, and post-release
+                                support.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section id="industries" class="alternate">
+                <div class="container">
+                    <div class="intro">
+                        <div class="eyebrow">Industries we serve</div>
+                        <h2>Development & support for industry</h2>
+                        <p>
+                            We have delivered software development and support for textile and engineering industry
+                            needs, applying cloud-native technology to build flexible digital solutions.
+                        </p>
+                    </div>
+                    <div class="cards">
+                        <article class="card">
+                            <div class="icon">🧵</div>
+                            <h3>Textile Industry</h3>
+                            <p>
+                                Development and support for textile business workflows, operations, and software
+                                systems.
+                            </p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">🏭</div>
+                            <h3>Engineering Industry</h3>
+                            <p>
+                                Software development and technical support for engineering-focused processes and
+                                business needs.
+                            </p>
+                        </article>
+                        <article class="card">
+                            <div class="icon">☁️</div>
+                            <h3>Cloud-Native Technology</h3>
+                            <p>
+                                Modern cloud-ready solutions designed for adaptability, scalability, and
+                                maintainability.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section id="projects">
+                <div class="container">
+                    <div class="intro">
+                        <div class="eyebrow">Projects &amp; Case Studies</div>
+                        <h2>Industry solutions in focus</h2>
+                        <p>
+                            Explore examples of the kinds of solutions Kortel Systems can deliver across textile,
+                            engineering, and cloud-native development.
+                        </p>
+                      
+                    </div>
+                    <div class="cards case-cards">
+                        <article class="card">
+                            <div class="case-label">TEXTILE • SOFTWARE DEVELOPMENT</div>
+                            <div class="case-visual" aria-hidden="true">🧵 <span>Production Workflow</span></div>
+                            <h3>Textile Operations Management</h3>
+                            <p>
+                                <strong>Challenge:</strong> Textile teams need clearer visibility across production and
+                                daily operations.
+                            </p>
+                            <p>
+                                <strong>Solution concept:</strong> A centralized web application for job tracking,
+                                workflow updates, and reporting.
+                            </p>
+                            <p>
+                                <strong>Potential value:</strong> More organized information and easier operational
+                                coordination.
+                            </p>
+                        </article>
+                        <article class="card">
+                            <div class="case-label">ENGINEERING • APPLICATION SUPPORT</div>
+                            <div class="case-visual" aria-hidden="true">⚙️ <span>Engineering Processes</span></div>
+                            <h3>Engineering Workflow Platform</h3>
+                            <p>
+                                <strong>Challenge:</strong> Engineering teams manage complex work items and
+                                documentation.
+                            </p>
+                            <p>
+                                <strong>Solution concept:</strong> A custom system for tracking tasks, documents, and
+                                process status.
+                            </p>
+                            <p><strong>Potential value:</strong> Better visibility and simpler collaboration.</p>
+                        </article>
+                        <article class="card">
+                            <div class="case-label">CLOUD NATIVE • MODERNIZATION</div>
+                            <div class="case-visual" aria-hidden="true">☁️ <span>Cloud Architecture</span></div>
+                            <h3>Cloud-Native Application Modernization</h3>
+                            <p>
+                                <strong>Challenge:</strong> Growing businesses need applications that can evolve with
+                                their needs.
+                            </p>
+                            <p>
+                                <strong>Solution concept:</strong> Modernize a business application using cloud-native
+                                architecture and deployment practices.
+                            </p>
+                            <p><strong>Potential value:</strong> Improved maintainability and room to scale.</p>
+                        </article>
+                    </div>
+                    <div class="case-extra">
+                        <article class="card">
+                            <div class="case-label">IT GOVERNANCE • OPERATIONS</div>
+                            <h3>Audit Readiness &amp; Controlled Releases</h3>
+                            <p>
+                                <strong>Challenge:</strong> Teams need traceable IT changes, documented controls, and
+                                reliable production operations.
+                            </p>
+                            <p>
+                                <strong>Solution concept:</strong> A workflow for audit evidence, compliance tasks,
+                                release approvals, deployment records, and production incident follow-up.
+                            </p>
+                            <p>
+                                <strong>Potential value:</strong> Clearer accountability, better traceability, and more
+                                consistent operational processes.
+                            </p>
+                            <p class="case-note">Illustrative concept, not a verified client engagement.</p>
+                        </article>
+                    </div>
+                    <div class="case-action">
+                        <a class="button outline" href="#contact">Discuss a Similar Project →</a>
+                    </div>
+                </div>
+            </section>
+            <section id="about">
+                <div class="container about-layout">
+                    <div>
+                        <div class="eyebrow">About Kortel Systems</div>
+                        <h2>Technology with purpose. Built around you.</h2>
+                        <p>
+                            We focus on understanding real business challenges and creating useful, maintainable
+                            software. Our development and support approach connects practical industry needs with modern
+                            technology.
+                        </p>
+                    </div>
+                    <ul class="points">
+                        <li><b>01</b> Client-focused collaboration</li>
+                      <li><b>02</b> Development, production support &amp; releases</li>
+                        <li><b>03</b> Modern cloud-native thinking</li>
+                        <li><b>04</b> Textile and engineering domain focus</li>
+                        
+                    </ul>
+                </div>
+            </section>
+            <section id="contact">
+                <div class="container">
+                    <div class="contact-panel">
+                        <div class="eyebrow">Get in touch</div>
+                        <h2>Have a project in mind?</h2>
+                        <p>Contact Kortel Systems to discuss software development or support.</p>
+                        <div class="contact-links">
+                            <a href="mailto:kortelsystems@gmail.com">✉ kortelsystems@gmail.com</a
+                            ><a href="tel:+919998687300">☎ +91 99986 87300</a>
+                        </div>
+                        <a class="button" href="mailto:kortelsystems@gmail.com?subject=Project%20Inquiry"
+                            >Email Kortel Systems →</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container">© <span id="year"></span> Kortel Systems. All rights reserved.</div>
+        </footer>
+        <script>
+            const menu = document.getElementById("menu"),
+                links = document.getElementById("navlinks");
+            menu.addEventListener("click", () => {
+                const opened = links.classList.toggle("open");
+                menu.setAttribute("aria-expanded", String(opened));
+            });
+            links.querySelectorAll("a").forEach((a) =>
+                a.addEventListener("click", () => {
+                    links.classList.remove("open");
+                    menu.setAttribute("aria-expanded", "false");
+                })
+            );
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </body>
 </html>
