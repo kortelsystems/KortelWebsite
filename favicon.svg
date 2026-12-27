@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+	<linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+	  <stop offset="0%" stop-color="#0F1F3A"/>
+	  <stop offset="100%" stop-color="#071120"/>
+	</linearGradient>
+	<linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+	  <stop offset="0%" stop-color="#3B82F6"/>
+	  <stop offset="50%" stop-color="#00D4FF"/>
+	  <stop offset="100%" stop-color="#0077FF"/>
+	</linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)"/>
+  <g transform="translate(22, 14)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+	<path d="M16 14 L16 86" stroke="#3B82F6" stroke-width="7"/>
+	<path d="M16 50 L64 14 M16 50 L66 86" stroke="url(#iconGrad)" stroke-width="7"/>
+	<path d="M16 14 L42 50 L66 86 M16 86 L42 50 L64 14" stroke="#00D4FF" stroke-width="4" opacity="0.8"/>
+	<circle cx="16" cy="14" r="8" fill="#3B82F6"/><circle cx="16" cy="14" r="3.5" fill="#0A192F"/>
+	<circle cx="16" cy="50" r="7" fill="#00D4FF"/><circle cx="16" cy="50" r="3" fill="#0A192F"/>
+	<circle cx="16" cy="86" r="8" fill="#00D4FF"/><circle cx="16" cy="86" r="3.5" fill="#0A192F"/>
+	<circle cx="42" cy="50" r="8" fill="#FFFFFF"/><circle cx="42" cy="50" r="4" fill="#0077FF"/>
+	<circle cx="64" cy="14" r="8" fill="#00D4FF"/><circle cx="64" cy="14" r="3.5" fill="#0A192F"/>
+	<circle cx="66" cy="86" r="8" fill="#3B82F6"/><circle cx="66" cy="86" r="3.5" fill="#0A192F"/>
+  </g>
+</svg>
