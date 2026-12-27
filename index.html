@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Kortel Systems in Surat offers software development, cloud-native solutions, IT auditing, compliance management, production support and release management.">
+    <title>Kortel Systems | Software Development & IT Services in Surat</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kortel Systems">
+    <meta property="og:title" content="Kortel Systems | Software Development & IT Services in Surat">
+    <meta property="og:description" content="Software development, cloud-native solutions, IT compliance, production support and release management for businesses in Surat and beyond.">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#070f20">
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #070f20;
+            --surface: #11243a;
+            --text: #f2f8ff;
+            --muted: #b6c9d8;
+            --accent: #65ebd4
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font: 16px/1.6 system-ui,Segoe UI,Arial,sans-serif;
+            overflow-x: hidden
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .wrap {
+            width: min(1150px,calc(100% - 40px));
+            margin: auto
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: #081427e8;
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid #ffffff20
+        }
+
+        nav {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 850;
+            white-space: nowrap
+        }
+
+            .logo span, .eyebrow, .highlight {
+                color: var(--accent)
+            }
+
+        .navlinks {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: .93rem
+        }
+
+            .navlinks a:hover {
+                color: var(--accent)
+            }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 23px;
+            border-radius: 11px;
+            background: var(--accent);
+            color: #062b2c;
+            font-weight: 800;
+            transition: transform .25s,box-shadow .25s
+        }
+
+            .btn:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 12px 35px #55ecd34b
+            }
+
+            .btn.ghost {
+                background: #ffffff12;
+                color: white;
+                border: 1px solid #ffffff55
+            }
+
+        .menu {
+            display: none;
+            border: 1px solid #ffffff55;
+            background: transparent;
+            color: white;
+            border-radius: 9px;
+            padding: 7px 13px;
+            font-size: 1.2rem
+        }
+
+        .hero {
+            position: relative;
+            isolation: isolate;
+            padding: 105px 0 115px;
+            overflow: hidden;
+            background: radial-gradient(ellipse at 80% 20%,#234e7870,transparent 55%),radial-gradient(ellipse at 15% 80%,#126e6060,transparent 55%)
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(3px);
+            pointer-events: none;
+            z-index: -1;
+            animation: float 8s ease-in-out infinite
+        }
+
+            .orb.one {
+                width: 300px;
+                height: 300px;
+                right: -70px;
+                top: 40px;
+                background: radial-gradient(circle at 30% 30%,#76e6e6aa,#3158c022 65%,transparent 75%)
+            }
+
+            .orb.two {
+                width: 210px;
+                height: 210px;
+                left: -95px;
+                bottom: -75px;
+                background: radial-gradient(circle,#44e9be70,transparent 70%);
+                animation-delay: -3s
+            }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 55px
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 800;
+            font-size: .78rem
+        }
+
+        h1 {
+            font-size: clamp(2.7rem,5.4vw,5rem);
+            line-height: 1.09;
+            letter-spacing: -2px;
+            margin: 16px 0 22px
+        }
+
+        h2 {
+            font-size: clamp(2rem,3.4vw,2.9rem);
+            line-height: 1.17;
+            letter-spacing: -1px;
+            margin: 12px 0 18px
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin: 10px 0
+        }
+
+        p {
+            color: var(--muted)
+        }
+
+        .lead {
+            font-size: 1.12rem
+        }
+
+        .actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 30px
+        }
+
+        .hero-art {
+            perspective: 900px
+        }
+
+        .glass {
+            position: relative;
+            transform: rotateY(-10deg) rotateX(5deg);
+            border: 1px solid #ffffff45;
+            border-radius: 24px;
+            padding: 28px;
+            background: linear-gradient(135deg,#204a70a8,#0d2338db);
+            box-shadow: 25px 35px 75px #0008,inset 0 1px #ffffff55;
+            animation: float 7s ease-in-out infinite
+        }
+
+            .glass:before {
+                content: "";
+                position: absolute;
+                inset: -1px;
+                border-radius: 24px;
+                background: linear-gradient(120deg,#ffffff20,transparent 50%);
+                pointer-events: none
+            }
+
+        .terminal {
+            background: #071627e8;
+            border: 1px solid #ffffff25;
+            border-radius: 14px;
+            overflow: hidden
+        }
+
+        .dots {
+            padding: 12px 18px;
+            color: #ff9a9a;
+            border-bottom: 1px solid #ffffff20;
+            letter-spacing: 6px
+        }
+
+        .terminal pre {
+            padding: 20px;
+            color: #9ff2de;
+            font-size: clamp(.73rem,1.1vw,.93rem);
+            line-height: 2;
+            overflow: auto
+        }
+
+        .float-tag {
+            position: absolute;
+            right: -15px;
+            bottom: -20px;
+            padding: 11px 17px;
+            border-radius: 12px;
+            background: #123e4b;
+            border: 1px solid #69ead180;
+            box-shadow: 0 12px 25px #0006;
+            font-weight: 800;
+            color: #baffef
+        }
+
+        section {
+            padding: 88px 0
+        }
+
+        .section-intro {
+            max-width: 760px;
+            margin-bottom: 35px
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 20px
+        }
+
+        .card {
+            background: linear-gradient(150deg,#172d47,#0d1e32);
+            border: 1px solid #ffffff22;
+            border-radius: 19px;
+            padding: 28px;
+            transform-style: preserve-3d;
+            transition: transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+            will-change: transform
+        }
+
+            .card:hover {
+                border-color: #6cebd3a0;
+                box-shadow: 0 22px 45px #0006
+            }
+
+            .card .icon {
+                font-size: 2rem
+            }
+
+            .card h3, .card p, .card .icon {
+                transform: translateZ(15px)
+            }
+
+        .alt {
+            background: #0c1a2d
+        }
+
+        .case-label {
+            font-size: .74rem;
+            color: var(--accent);
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .case-visual {
+            min-height: 125px;
+            border-radius: 14px;
+            margin: 16px 0;
+            background: linear-gradient(140deg,#25577a,#0e6056);
+            display: grid;
+            place-content: center;
+            text-align: center;
+            font-size: 2rem
+        }
+
+            .case-visual span {
+                font-size: .85rem;
+                font-weight: 700
+            }
+
+        .notice {
+            border-left: 3px solid var(--accent);
+            padding: 10px 15px;
+            background: #ffffff0b;
+            border-radius: 0 8px 8px 0;
+            font-size: .92rem
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center
+        }
+
+        .points {
+            list-style: none;
+            padding: 0
+        }
+
+            .points li {
+                padding: 14px 0;
+                border-bottom: 1px solid #ffffff20
+            }
+
+            .points b {
+                color: var(--accent);
+                margin-right: 12px
+            }
+
+        .contact {
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 24px;
+            background: linear-gradient(125deg,#214b75,#0c6055);
+            box-shadow: 0 20px 60px #0004
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 14px 28px;
+            flex-wrap: wrap;
+            margin: 24px 0;
+            font-weight: 700
+        }
+
+            .contact-links a {
+                overflow-wrap: anywhere
+            }
+
+                .contact-links a:hover {
+                    text-decoration: underline
+                }
+
+        footer {
+            padding: 30px 0;
+            color: var(--muted);
+            border-top: 1px solid #ffffff20
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity .75s ease,transform .75s ease
+        }
+
+            .reveal.visible {
+                opacity: 1;
+                transform: translateY(0)
+            }
+
+        @keyframes float {
+            0%,100% {
+                translate: 0 0
+            }
+
+            50% {
+                translate: 0 -18px
+            }
+        }
+
+        @media(max-width:900px) {
+            .menu {
+                display: block
+            }
+
+            .navlinks {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                background: #0d2036;
+                padding: 22px;
+                flex-direction: column;
+                align-items: stretch
+            }
+
+                .navlinks.open {
+                    display: flex
+                }
+
+            .hero-grid, .about-grid {
+                grid-template-columns: 1fr
+            }
+
+            .hero-art {
+                max-width: 550px
+            }
+
+            .cards {
+                grid-template-columns: repeat(2,minmax(0,1fr))
+            }
+        }
+
+        @media(max-width:600px) {
+            .cards {
+                grid-template-columns: 1fr
+            }
+
+            .hero {
+                padding: 65px 0 85px
+            }
+
+            .glass {
+                transform: none
+            }
+
+            .float-tag {
+                right: 0
+            }
+
+            section {
+                padding: 65px 0
+            }
+
+            .contact-links {
+                flex-direction: column
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            html {
+                scroll-behavior: auto
+            }
+
+            *, *:before, *:after {
+                animation: none !important;
+                transition: none !important
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none
+            }
+
+            .glass {
+                transform: none
+            }
+        }
+
+        /* Lightweight live icon animations; no external libraries required */
+        .card .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 17px;
+            background: linear-gradient(145deg,#1c4a61,#16314e);
+            box-shadow: inset 0 1px #ffffff33,0 9px 22px #0004;
+            transform-origin: center;
+            animation: iconBob 3.5s ease-in-out infinite;
+            transition: filter .25s,background .25s
+        }
+
+        .card:nth-child(3n+2) .icon {
+            animation: iconPulse 3s ease-in-out infinite
+        }
+
+        .card:nth-child(3n) .icon {
+            animation: iconRock 4s ease-in-out infinite
+        }
+
+        .card:nth-child(3n+2) .icon {
+            animation-delay: -1.2s
+        }
+
+        .card:nth-child(3n) .icon {
+            animation-delay: -2s
+        }
+
+        .card:hover .icon {
+            filter: drop-shadow(0 0 12px #65ebd4a0);
+            background: linear-gradient(145deg,#236d77,#183f5c)
+        }
+
+        @keyframes iconBob {
+            0%,100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-7px)
+            }
+        }
+
+        @keyframes iconPulse {
+            0%,100% {
+                transform: scale(1)
+            }
+
+            50% {
+                transform: scale(1.12)
+            }
+        }
+
+        @keyframes iconRock {
+            0%,100% {
+                transform: rotate(-5deg)
+            }
+
+            50% {
+                transform: rotate(6deg)
+            }
+        }
+
+        .case-visual {
+            position: relative;
+            overflow: hidden;
+            animation: caseGlow 5s ease-in-out infinite
+        }
+
+            .case-visual:after {
+                content: "";
+                position: absolute;
+                inset: -100% auto -100% -45%;
+                width: 32%;
+                transform: rotate(25deg);
+                background: linear-gradient(90deg,transparent,#ffffff22,transparent);
+                animation: shine 5s ease-in-out infinite;
+                pointer-events: none
+            }
+
+        @keyframes caseGlow {
+            0%,100% {
+                box-shadow: inset 0 0 0 #65ebd400
+            }
+
+            50% {
+                box-shadow: inset 0 0 30px #65ebd428
+            }
+        }
+
+        @keyframes shine {
+            0%,20% {
+                left: -45%
+            }
+
+            55%,100% {
+                left: 140%
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .card .icon, .case-visual, .case-visual:after {
+                animation: none !important
+            }
+
+            .card .icon {
+                transform: none !important
+            }
+        }
+
+        /* Crisp SVG iconography */
+        .card .icon svg {
+            width: 32px;
+            height: 32px;
+            display: block;
+            stroke: var(--accent);
+            filter: drop-shadow(0 0 4px #65ebd455)
+        }
+
+        .case-visual {
+            gap: 8px
+        }
+
+            .case-visual svg {
+                width: 48px;
+                height: 48px;
+                stroke: #c1fff1;
+                justify-self: center;
+                filter: drop-shadow(0 0 10px #65ebd488)
+            }
+        /* Restore a clearly separated, responsive project CTA */
+        .project-cta {
+            margin-top: 32px;
+            padding: 30px 34px;
+            border: 1px solid #65ebd466;
+            border-radius: 22px;
+            background: linear-gradient(110deg,#173d54,#11534c);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            box-shadow: 0 20px 45px #0004
+        }
+
+        .project-cta-copy {
+            min-width: 0;
+            max-width: 640px
+        }
+
+        .project-cta h3 {
+            font-size: 1.55rem;
+            margin: 7px 0
+        }
+
+        .project-cta p {
+            margin: 0
+        }
+
+        .project-cta .btn {
+            flex-shrink: 0;
+            text-align: center;
+            white-space: nowrap
+        }
+
+        @media(max-width:760px) {
+            .project-cta {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 25px
+            }
+
+                .project-cta .btn {
+                    white-space: normal
+                }
+        }
+
+        .office-address {
+            max-width: 640px;
+            margin: 0 auto 28px;
+            padding: 20px 24px;
+            border: 1px solid #ffffff50;
+            border-radius: 16px;
+            background: #081d2e66;
+            text-align: center
+        }
+
+        .address-heading {
+            font-weight: 800;
+            color: #baffef;
+            margin-bottom: 7px
+        }
+
+        .office-address address {
+            font-style: normal;
+            line-height: 1.7;
+            color: #f3fffd
+        }
+
+        .office-address a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #baffef;
+            text-decoration: underline;
+            text-underline-offset: 3px
+        }
+
+            .office-address a:hover {
+                color: white
+            }
+
+        .step-num {
+            color: var(--accent);
+            font-size: 1.6rem;
+            font-weight: 850;
+            letter-spacing: 1px
+        }
+
+        .faq-list {
+            max-width: 880px
+        }
+
+            .faq-list details {
+                background: #12283e;
+                border: 1px solid #ffffff26;
+                border-radius: 14px;
+                margin-bottom: 13px;
+                padding: 17px 21px
+            }
+
+            .faq-list summary {
+                cursor: pointer;
+                font-weight: 750
+            }
+
+            .faq-list p {
+                margin-bottom: 0
+            }
+
+            .faq-list a {
+                color: var(--accent);
+                text-decoration: underline
+            }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+            margin-bottom: 16px
+        }
+
+            .footer-links a:hover {
+                color: var(--accent)
+            }
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Kortel Systems", "description": "Software development, cloud-native solutions, IT auditing and compliance management, production support and release management.", "email": "kortelsystems@gmail.com", "telephone": "+91 99986 87300", "address": {"@type": "PostalAddress", "streetAddress": "Plot No.425/8, Rd Number 4, GIDC, Sachin", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "394230", "addressCountry": "IN"}, "contactPoint": {"@type": "ContactPoint", "contactType": "business inquiries", "email": "kortelsystems@gmail.com", "telephone": "+91 99986 87300"}}</script>
+</head>
+<body>
+    <header><div class="wrap"><nav><a class="logo" href="#home">Kortel <span>Systems.</span></a><button type="button" id="menu" class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#projects">Projects</a><a href="#approach">Our Approach</a><a href="#about">About</a><a href="#contact" class="btn">Contact Us</a></div></nav></div></header><main>
+        <section class="hero" id="home">
+            <div class="orb one"></div><div class="orb two"></div><div class="wrap hero-grid">
+                <div class="reveal"><div class="eyebrow">Engineering tomorrow's software</div><h1>Software solutions.<br><span class="highlight">Built for business.</span></h1><p class="lead">Kortel Systems delivers cloud-native software development, industry solutions, IT auditing, compliance management, production support and release management.</p><div class="actions"><a href="#services" class="btn">Explore Services →</a><a href="#contact" class="btn ghost">Let's Talk</a></div></div><div class="hero-art reveal">
+                    <div class="glass">
+                        <div class="terminal">
+                            <div class="dots">● ● ●</div><pre>const kortel = {
+  industries: [
+    "Textile", "Engineering"
+  ],
+  expertise: [
+    "Cloud Native",
+    "IT Compliance",
+    "Production Support",
+    "Release Management"
+  ],
+  mission: "Build Beyond"
+};</pre>
+                        </div><div class="float-tag">✦ Cloud-Native Ready</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="services"><div class="wrap"><div class="section-intro reveal"><div class="eyebrow">What we do</div><h2>End-to-end technology services</h2><p>Practical solutions from application development through reliable day-to-day operations.</p></div><div class="cards"><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="13" rx="2" /><path d="M8 22h8M12 18v4M7 10l2 2-2 2m5 0h4" /></svg></div><h3>Web & Custom Software</h3><p>Responsive business applications and tailored software workflows.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2M10 5h4" /></svg></div><h3>Mobile Applications</h3><p>Connected mobile experiences for teams and customers.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18H6a4 4 0 0 1-.6-7.96A7 7 0 0 1 19 12a3 3 0 0 1-1 6h-2" /><path d="M12 12v10m-4-4 4 4 4-4" /></svg></div><h3>Cloud-Native Development</h3><p>Modern application architectures designed for flexibility and growth.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 10h18M9 10v9M13 14h5" /></svg></div><h3>UI/UX Design</h3><p>Clear, intuitive interfaces for business software.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6" /><path d="m14.5 14.5 6 6M8 10l2 2 3-4" /></svg></div><h3>IT Auditing & Compliance Management</h3><p>IT control reviews, audit readiness, compliance tracking and documentation.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V7l8-4 8 4v10l-8 4zM4 7l8 5 8-5M12 12v9" /></svg></div><h3>Production Support</h3><p>Monitoring, incident triage, issue resolution and root-cause analysis.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l8-12 8 12-8-3-8 3zM12 13v8M8 21h8" /></svg></div><h3>Release Management</h3><p>Release planning, deployment coordination, change tracking and validation.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3a6 6 0 0 0 7 7l-9 9a4 4 0 0 1-6-6l8-10zM6 19l-3 2" /></svg></div><h3>Maintenance & Improvement</h3><p>Ongoing software updates, technical support and enhancements.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l5-5 4 3 4-3 5 5-5 7-4-3-4 3zM8 8l4-3 4 3" /></svg></div><h3>Technology Consulting</h3><p>Solution planning aligned with your business priorities.</p></article></div></div></section>
+        <section class="alt" id="industries"><div class="wrap"><div class="section-intro reveal"><div class="eyebrow">Industries we serve</div><h2>Industry knowledge meets modern technology</h2><p>Development and support for textile and engineering industry needs, backed by cloud-native thinking.</p></div><div class="cards"><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 10h16M9 4v16M14 10v10M4 15h5" /></svg></div><h3>Textile Industry</h3><p>Software development and support for textile operations and workflows.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l6-4v16M9 11l6-4v14M15 13l6-3v11M2 21h20M6 11h1M12 13h1M18 15h1" /></svg></div><h3>Engineering Industry</h3><p>Business applications and technical support for engineering processes.</p></article><article class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18H6a4 4 0 0 1-.6-7.96A7 7 0 0 1 19 12a3 3 0 0 1-1 6h-2" /><path d="M8 16l4-4 4 4M12 12v9" /></svg></div><h3>Cloud-Native Technology</h3><p>Cloud-ready applications built for maintainability and scalability.</p></article></div></div></section>
+        <section id="projects"><div class="wrap"><div class="section-intro reveal"><div class="eyebrow">Projects & Case Studies</div><h2>Solutions in focus</h2><p>Examples of the types of challenges we can help address.</p><p class="notice">Illustrative concepts only. Replace with verified client work and outcomes before presenting these as completed projects.</p></div><div class="cards"><article class="card reveal"><div class="case-label">TEXTILE • DEVELOPMENT</div><div class="case-visual"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 10h16M9 4v16M14 10v10M4 15h5" /></svg><span>Production Workflows</span></div><h3>Textile Operations Management</h3><p><b>Challenge:</b> Visibility into production and job status.</p><p><b>Concept:</b> Centralized tracking and reporting application.</p><p><b>Potential value:</b> Better coordination and information flow.</p></article><article class="card reveal"><div class="case-label">ENGINEERING • SUPPORT</div><div class="case-visual"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l6-4v16M9 11l6-4v14M15 13l6-3v11M2 21h20M6 11h1M12 13h1M18 15h1" /></svg><span>Process Management</span></div><h3>Engineering Workflow Platform</h3><p><b>Challenge:</b> Tracking tasks and technical documents.</p><p><b>Concept:</b> Custom workflow and document management.</p><p><b>Potential value:</b> Clearer process visibility.</p></article><article class="card reveal"><div class="case-label">CLOUD • MODERNIZATION</div><div class="case-visual"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18H6a4 4 0 0 1-.6-7.96A7 7 0 0 1 19 12a3 3 0 0 1-1 6h-2" /><path d="M12 12v10m-4-4 4 4 4-4" /></svg><span>Modern Architecture</span></div><h3>Cloud-Native Modernization</h3><p><b>Challenge:</b> Adapting software to evolving business needs.</p><p><b>Concept:</b> Cloud-native application architecture.</p><p><b>Potential value:</b> Improved maintainability.</p></article><article class="card reveal"><div class="case-label">IT GOVERNANCE • OPERATIONS</div><div class="case-visual"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6" /><path d="m14.5 14.5 6 6M8 10l2 2 3-4" /></svg><span>Audit & Release Controls</span></div><h3>Audit Readiness & Controlled Releases</h3><p><b>Challenge:</b> Traceable changes and documented controls.</p><p><b>Concept:</b> Audit evidence, compliance tasks, release approvals and incident follow-up.</p><p><b>Potential value:</b> Clearer accountability.</p></article></div><div class="project-cta reveal"><div class="project-cta-copy"><div class="eyebrow">Your next project starts here</div><h3>Have a similar challenge?</h3><p>Let's explore the right software, support or compliance solution for your business.</p></div><a class="btn" href="#contact">Discuss a Similar Project <span aria-hidden="true">→</span></a></div></div></section>
+        <section id="approach" class="alt"><div class="wrap"><div class="section-intro reveal"><div class="eyebrow">How we work</div><h2>A clear approach from discovery to ongoing support</h2><p>Our approach is designed to keep business goals, software quality, and operational continuity in focus.</p></div><div class="cards"><article class="card reveal"><div class="step-num">01</div><h3>Understand Requirements</h3><p>Discuss objectives, users, existing systems, risks, and priorities before defining the solution.</p></article><article class="card reveal"><div class="step-num">02</div><h3>Plan &amp; Develop</h3><p>Define scope, architecture, milestones, and implementation approach with clear communication.</p></article><article class="card reveal"><div class="step-num">03</div><h3>Validate &amp; Release</h3><p>Review functionality, coordinate changes, and prepare releases with appropriate checks.</p></article><article class="card reveal"><div class="step-num">04</div><h3>Support &amp; Improve</h3><p>Handle production issues, maintain applications, and prioritize enhancements as needs evolve.</p></article></div></div></section>
+        <section id="why-us"><div class="wrap"><div class="section-intro reveal"><div class="eyebrow">Why Kortel Systems</div><h2>Practical technology, with operations in mind</h2><p>Our service focus connects application delivery with the work required to operate and improve software after launch.</p></div><div class="cards"><article class="card reveal"><h3>Industry-Oriented Thinking</h3><p>Solutions informed by textile and engineering business workflows.</p></article><article class="card reveal"><h3>Beyond Initial Delivery</h3><p>Production support, maintenance, and release coordination are part of our service offering.</p></article><article class="card reveal"><h3>Governance Awareness</h3><p>IT auditing and compliance management complement software delivery and operations.</p></article></div></div></section>
+        <section id="faq" class="alt"><div class="wrap"><div class="section-intro reveal"><div class="eyebrow">Frequently asked questions</div><h2>Questions before starting a project</h2></div><div class="faq-list reveal"><details><summary>Which industries does Kortel Systems work with?</summary><p>Our website highlights software development and support for textile and engineering businesses.</p></details><details><summary>Do you provide production support and release management?</summary><p>Yes, these are listed among our services. The specific support scope, coverage, and release process can be discussed for each engagement.</p></details><details><summary>Can you help with IT auditing and compliance management?</summary><p>We offer IT control reviews, audit-readiness support, compliance tracking, and related documentation services. Applicable standards and deliverables depend on your requirements.</p></details><details><summary>How can I discuss a project?</summary><p>Email <a href="mailto:kortelsystems@gmail.com">kortelsystems@gmail.com</a> or call <a href="tel:+919998687300">+91 99986 87300</a> to discuss your needs.</p></details></div></div></section>
+        <section class="alt" id="about"><div class="wrap about-grid"><div class="reveal"><div class="eyebrow">About Kortel Systems</div><h2>Technology with purpose. Built around you.</h2><p>Kortel Systems is a software services business based in Sachin, Surat, Gujarat. Our website focuses on development and support for textile and engineering businesses, cloud-native applications, IT compliance, production support, and release management. We welcome conversations about project requirements and service scope.</p></div><ul class="points reveal"><li><b>01</b> Client-focused collaboration</li><li><b>02</b> Cloud-native thinking</li><li><b>03</b> Textile and engineering experience</li><li><b>04</b> Production support and release management</li><li><b>05</b> IT auditing and compliance management</li></ul></div></section>
+        <section id="contact"><div class="wrap"><div class="contact reveal"><div class="eyebrow">Let's connect</div><h2>Let's build something great.</h2><p>Reach out to discuss your software, support or compliance needs.</p><div class="contact-links"><a href="mailto:kortelsystems@gmail.com">✉ kortelsystems@gmail.com</a><a href="tel:+919998687300">☎ +91 99986 87300</a></div><div class="office-address"><div class="address-heading">⌖ Our Office Address</div><address>Plot No.425/8, Rd Number 4, GIDC, Sachin, Surat, Sachin INA, Gujarat 394230</address><a href="https://www.google.com/maps/search/?api=1&query=Plot%20No.425/8%2C%20Rd%20Number%204%2C%20GIDC%2C%20Sachin%2C%20Surat%2C%20Sachin%20INA%2C%20Gujarat%20394230" target="_blank" rel="noopener noreferrer">View on Google Maps ↗</a></div><a class="btn" href="mailto:kortelsystems@gmail.com?subject=Project%20Inquiry">Start a Conversation →</a></div></div></section>
+    </main><footer><div class="wrap footer-links"><a href="privacy.html">Privacy Notice</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div><div class="wrap">© <span id="year"></span> Kortel Systems. All rights reserved.</div></footer>
+    <script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.getElementById('year').textContent=new Date().getFullYear();const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!reduced&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));if(!reduced&&matchMedia('(hover:hover) and (pointer:fine)').matches){document.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(850px) rotateX(${-y*7}deg) rotateY(${x*7}deg) translateY(-5px)`});card.addEventListener('pointerleave',()=>card.style.transform='')})}
+    </script>
+</body>
+</html>
